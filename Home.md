@@ -19,7 +19,7 @@ Wait and **publish** it
 
 # Push the tag in GitHub
 
-    git push–tags
+    git push --tags
 
     git push origin master
 
